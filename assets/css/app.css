@@ -1201,6 +1201,12 @@ select.inp {
   color: #fff;
 }
 
+.link-pill[href^="#"]::after {
+  content: "→";
+  font-size: 11px;
+  opacity: 0.55;
+}
+
 .link-pill:hover::after {
   opacity: 0.9;
 }
